@@ -1,0 +1,45 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - heading "单词学习" [level=1] [ref=e117]
+  - main [ref=e8]:
+    - generic [ref=e118]:
+      - generic [ref=e119]:
+        - generic [ref=e120]:
+          - generic [ref=e121]: 41秒
+          - generic [ref=e122]: 累计学习
+        - generic [ref=e124]:
+          - generic [ref=e125]: 1次
+          - generic [ref=e126]: 完成学习
+        - generic [ref=e128]:
+          - generic [ref=e129]: 2词
+          - generic [ref=e130]: 错词积累
+      - generic [ref=e131]:
+        - generic [ref=e132]: 内置词库
+        - generic [ref=e133]:
+          - button "CET-6 核心词汇 大学英语六级考试高频核心词汇 · 503 词" [ref=e134]:
+            - generic [ref=e135]:
+              - generic [ref=e136]:
+                - generic [ref=e137]: CET-6 核心词汇
+                - generic [ref=e138]: 大学英语六级考试高频核心词汇 · 503 词
+              - img [ref=e140]
+          - button "雅思 6-8 分词汇 雅思考试 6.0-8.0 分段核心学术词汇 · 166 词" [ref=e142]:
+            - generic [ref=e143]:
+              - generic [ref=e144]:
+                - generic [ref=e145]: 雅思 6-8 分词汇
+                - generic [ref=e146]: 雅思考试 6.0-8.0 分段核心学术词汇 · 166 词
+              - img [ref=e148]
+      - generic [ref=e150]:
+        - generic [ref=e151]:
+          - generic [ref=e152]: 自定义词库
+          - button "管理 →" [ref=e153]
+        - button "+ 创建自定义词库" [ref=e154]:
+          - generic [ref=e155]: +
+          - generic [ref=e156]: 创建自定义词库
+      - generic [ref=e157]:
+        - button "错词本 (2)" [ref=e158]:
+          - img [ref=e159]
+          - text: 错词本
+          - generic [ref=e162]: (2)
+        - button "统计" [ref=e163]:
+          - img [ref=e164]
+          - text: 统计

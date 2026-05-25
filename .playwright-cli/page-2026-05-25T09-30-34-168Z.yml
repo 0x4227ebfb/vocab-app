@@ -1,0 +1,27 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - button [ref=e55]:
+      - img [ref=e56]
+  - main [ref=e8]:
+    - generic [ref=e58]:
+      - generic [ref=e59]:
+        - button "退出" [ref=e60]:
+          - img [ref=e61]
+          - text: 退出
+        - generic [ref=e63]:
+          - generic [ref=e64]: 0:36
+          - generic [ref=e65]: "|"
+          - generic [ref=e66]: 0:36
+        - generic [ref=e67]: 3/3
+      - generic [ref=e70]:
+        - generic [ref=e102]: 促进；帮助；使便利
+        - generic [ref=e103]:
+          - button "按 Tab 朗读" [ref=e104]:
+            - img [ref=e105]
+          - generic [ref=e108]: Tab 朗读
+      - textbox "输入英文单词" [active] [ref=e80]
+      - generic [ref=e81]:
+        - button [ref=e82]:
+          - img [ref=e83]
+        - button "确认" [disabled] [ref=e85]
+        - button "跳过" [ref=e86]

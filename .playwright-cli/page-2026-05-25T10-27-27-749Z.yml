@@ -1,0 +1,27 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - button [ref=e409]:
+      - img [ref=e410]
+  - main [ref=e8]:
+    - generic [ref=e412]:
+      - generic [ref=e413]:
+        - button "退出" [ref=e414]:
+          - img [ref=e415]
+          - text: 退出
+        - generic [ref=e417]:
+          - generic [ref=e418]: 0:00
+          - generic [ref=e419]: "|"
+          - generic [ref=e420]: 0:00
+        - generic [ref=e421]: 1/50
+      - generic [ref=e424]:
+        - generic [ref=e426]: 计算；估计
+        - generic [ref=e427]:
+          - button "按 Tab 朗读" [ref=e428]:
+            - img [ref=e429]
+          - generic [ref=e432]: Tab 朗读
+      - textbox "输入英文单词" [ref=e434]
+      - generic [ref=e435]:
+        - button [disabled] [ref=e436]:
+          - img [ref=e437]
+        - button "确认" [disabled] [ref=e439]
+        - button "跳过" [ref=e440]

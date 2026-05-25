@@ -1,0 +1,32 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - button [ref=e55]:
+      - img [ref=e56]
+  - main [ref=e8]:
+    - generic [ref=e58]:
+      - generic [ref=e59]:
+        - button "退出" [ref=e60]:
+          - img [ref=e61]
+          - text: 退出
+        - generic [ref=e63]:
+          - generic [ref=e64]: 0:07
+          - generic [ref=e65]: "|"
+          - generic [ref=e66]: 0:07
+        - generic [ref=e67]: 1/50
+      - generic [ref=e70]:
+        - generic [ref=e72]: 贫困；贫穷；缺乏
+        - generic [ref=e73]:
+          - button "按 Tab 朗读" [ref=e74]:
+            - img [ref=e75]
+          - generic [ref=e78]: Tab 朗读
+        - generic [ref=e87]:
+          - generic [ref=e88]:
+            - img [ref=e89]
+            - text: 再试一次
+          - generic [ref=e92]: poverty
+      - textbox "输入英文单词" [active] [ref=e80]
+      - generic [ref=e81]:
+        - button [disabled] [ref=e82]:
+          - img [ref=e83]
+        - button "确认" [disabled] [ref=e85]
+        - button "跳过" [disabled] [ref=e86]

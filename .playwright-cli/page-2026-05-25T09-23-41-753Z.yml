@@ -1,0 +1,27 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - button [ref=e55]:
+      - img [ref=e56]
+  - main [ref=e8]:
+    - generic [ref=e58]:
+      - generic [ref=e59]:
+        - button "退出" [ref=e60]:
+          - img [ref=e61]
+          - text: 退出
+        - generic [ref=e63]:
+          - generic [ref=e64]: 0:25
+          - generic [ref=e65]: "|"
+          - generic [ref=e66]: 0:25
+        - generic [ref=e67]: 2/50
+      - generic [ref=e70]:
+        - generic [ref=e94]: 限制；约束；限定
+        - generic [ref=e95]:
+          - button "按 Tab 朗读" [ref=e96]:
+            - img [ref=e97]
+          - generic [ref=e100]: Tab 朗读
+      - textbox "输入英文单词" [active] [ref=e80]
+      - generic [ref=e81]:
+        - button [ref=e82]:
+          - img [ref=e83]
+        - button "确认" [disabled] [ref=e85]
+        - button "跳过" [ref=e86]

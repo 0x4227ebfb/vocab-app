@@ -1,0 +1,32 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - button [ref=e56]:
+      - img [ref=e57]
+  - main [ref=e8]:
+    - generic [ref=e59]:
+      - generic [ref=e60]:
+        - button "退出" [ref=e61]:
+          - img [ref=e62]
+          - text: 退出
+        - generic [ref=e64]:
+          - generic [ref=e65]: 0:07
+          - generic [ref=e66]: "|"
+          - generic [ref=e67]: 0:48
+        - generic [ref=e68]: 1/3
+      - generic [ref=e71]:
+        - generic [ref=e73]: 管理；行政；政府
+        - generic [ref=e74]:
+          - button "按 Tab 朗读" [ref=e75]:
+            - img [ref=e76]
+          - generic [ref=e79]: Tab 朗读
+        - generic [ref=e88]:
+          - generic [ref=e89]:
+            - img [ref=e90]
+            - text: 再试一次
+          - generic [ref=e93]: administration
+      - textbox "输入英文单词" [active] [ref=e81]
+      - generic [ref=e82]:
+        - button [disabled] [ref=e83]:
+          - img [ref=e84]
+        - button "确认" [disabled] [ref=e86]
+        - button "跳过" [disabled] [ref=e87]
