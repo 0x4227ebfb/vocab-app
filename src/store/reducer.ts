@@ -1,4 +1,4 @@
-import type { AppState, AppAction, WordBank, WrongRecord, StudySession } from '../types'
+import type { AppState, AppAction, WordBank, StudySession } from '../types'
 import { generateId } from '../utils/id'
 import { addDays, today } from '../utils/ebbinghaus'
 
@@ -264,6 +264,7 @@ export function appReducer(state: AppState, action: AppAction): AppState {
           english: word.english,
           chinese: word.chinese,
           pronunciation: word.pronunciation,
+          partOfSpeech: word.partOfSpeech,
           bankId,
           errorCount: 1,
           currentStage: 0,

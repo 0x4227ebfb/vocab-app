@@ -168,7 +168,21 @@ export default function SpeakingTopicPage() {
 
       {/* Prompt */}
       <div className="p-5 bg-white rounded-2xl border border-[var(--color-border-light)] mb-6">
-        <div className="text-xs font-medium text-[var(--color-text-muted)] uppercase tracking-widest mb-3">题目</div>
+        <div className="flex items-center justify-between mb-3">
+          <span className="text-xs font-medium text-[var(--color-text-muted)] uppercase tracking-widest">题目</span>
+          {speechAvailable && (
+            <button
+              onClick={() => speak(topic.prompt, 'en-US')}
+              className="w-7 h-7 flex items-center justify-center rounded-full bg-[var(--color-bg-input)] text-[var(--color-accent)] hover:bg-[var(--color-accent-bg)] transition-all duration-200"
+              title="朗读题目"
+            >
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+              </svg>
+            </button>
+          )}
+        </div>
         <div className="text-sm text-[var(--color-text)] leading-relaxed whitespace-pre-line">
           {topic.prompt}
         </div>

@@ -12,6 +12,7 @@ export interface Word {
   english: string
   chinese: string
   pronunciation: string
+  partOfSpeech?: string
   roots?: RootPart[]
   mnemonic?: string
   collocations?: string[]
@@ -43,6 +44,7 @@ export interface WrongRecord {
   english: string
   chinese: string
   pronunciation: string
+  partOfSpeech?: string
   bankId: string
   errorCount: number
   currentStage: number

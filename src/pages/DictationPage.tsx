@@ -330,7 +330,10 @@ export default function DictationPage() {
           <div className="text-2xl font-semibold text-[var(--color-text)] tracking-tight">
             {currentWord.english}
           </div>
-          <div className="text-sm text-[var(--color-text-muted)] mt-1">{currentWord.chinese}</div>
+          <div className="text-sm text-[var(--color-text-muted)] mt-1">
+            {currentWord.chinese}
+            {currentWord.partOfSpeech && <span className="ml-2 text-[11px] text-[var(--color-accent)]">({currentWord.partOfSpeech})</span>}
+          </div>
         </div>
       )}
 

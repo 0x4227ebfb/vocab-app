@@ -298,6 +298,13 @@ export default function QuizPage() {
           <div className="text-[2.75rem] font-semibold text-[var(--color-text)] leading-tight tracking-tight">
             {currentWord.chinese}
           </div>
+          {currentWord.partOfSpeech && (
+            <div className="mt-2">
+              <span className="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-[var(--color-accent-bg)] text-[var(--color-accent)]">
+                {currentWord.partOfSpeech}
+              </span>
+            </div>
+          )}
         </div>
 
         {/* Speaker button only */}

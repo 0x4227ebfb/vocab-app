@@ -1,6 +1,7 @@
 import { useNavigate } from 'react-router-dom'
 import { useAppContext } from '../store/AppContext'
 import { getDueCount } from '../utils/ebbinghaus'
+import { computeBankProgress, formatProgress } from '../utils/bankProgress'
 import Heatmap from '../components/heatmap/Heatmap'
 
 function formatTime(s: number): string {
@@ -77,7 +78,9 @@ export default function HomePage() {
           内置词库
         </div>
         <div className="space-y-2.5">
-          {builtin.map(bank => (
+          {builtin.map(bank => {
+            const progress = computeBankProgress(state.sessionHistory, bank.id, bank.words.length)
+            return (
             <div
               key={bank.id}
               className="p-5 bg-white rounded-2xl border border-[var(--color-border-light)] hover:shadow-[var(--color-shadow-md)] hover:border-transparent transition-all duration-300 group"
@@ -87,6 +90,17 @@ export default function HomePage() {
                   <div className="font-medium text-[var(--color-text)]">{bank.name}</div>
                   <div className="text-sm text-[var(--color-text-muted)] mt-0.5">
                     {bank.description} · {bank.words.length} 词
+                  </div>
+                  <div className="mt-2 flex items-center gap-2">
+                    <div className="flex-1 h-1 bg-[var(--color-border-light)] rounded-full overflow-hidden">
+                      <div
+                        className="h-full bg-[var(--color-accent)] rounded-full transition-all duration-500"
+                        style={{ width: formatProgress(progress) }}
+                      />
+                    </div>
+                    <span className="text-[10px] text-[var(--color-text-muted)] tabular-nums shrink-0">
+                      {progress.correctUnique}/{progress.total}
+                    </span>
                   </div>
                 </div>
                 <div className="flex items-center gap-1.5 shrink-0">
@@ -112,7 +126,7 @@ export default function HomePage() {
                 </div>
               </div>
             </div>
-          ))}
+          )})}
         </div>
       </section>
 
@@ -139,7 +153,9 @@ export default function HomePage() {
           </button>
         ) : (
           <div className="space-y-2.5">
-            {custom.map(bank => (
+            {custom.map(bank => {
+              const progress = computeBankProgress(state.sessionHistory, bank.id, bank.words.length)
+              return (
               <div
                 key={bank.id}
                 className={`p-5 bg-white rounded-2xl border border-[var(--color-border-light)] hover:shadow-[var(--color-shadow-md)] hover:border-transparent transition-all duration-300 group ${bank.words.length === 0 ? 'opacity-50' : ''}`}
@@ -153,6 +169,19 @@ export default function HomePage() {
                     <div className="text-sm text-[var(--color-text-muted)] mt-0.5">
                       {bank.description || '自定义'} · {bank.words.length} 词
                     </div>
+                    {bank.words.length > 0 && (
+                      <div className="mt-2 flex items-center gap-2">
+                        <div className="flex-1 h-1 bg-[var(--color-border-light)] rounded-full overflow-hidden">
+                          <div
+                            className="h-full bg-[var(--color-accent)] rounded-full transition-all duration-500"
+                            style={{ width: formatProgress(progress) }}
+                          />
+                        </div>
+                        <span className="text-[10px] text-[var(--color-text-muted)] tabular-nums shrink-0">
+                          {progress.correctUnique}/{progress.total}
+                        </span>
+                      </div>
+                    )}
                   </div>
                   {bank.words.length > 0 && (
                     <div className="flex items-center gap-1.5 shrink-0">
@@ -179,7 +208,7 @@ export default function HomePage() {
                   )}
                 </div>
               </div>
-            ))}
+            )})}
           </div>
         )}
       </section>

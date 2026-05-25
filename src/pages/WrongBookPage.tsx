@@ -8,7 +8,7 @@ type Filter = 'all' | 'due'
 
 export default function WrongBookPage() {
   const navigate = useNavigate()
-  const { state, startQuiz } = useAppContext()
+  const { state, startQuiz, dispatch } = useAppContext()
   const [filter, setFilter] = useState<Filter>('all')
 
   const todayStr = today()
@@ -32,14 +32,41 @@ export default function WrongBookPage() {
       {dueWords.length > 0 && (
         <button
           onClick={() => { startQuiz('review', true); navigate('/quiz/review') }}
-          className="w-full mb-6 p-5 bg-[var(--color-accent-bg)] rounded-2xl text-left hover:bg-[var(--color-accent-bg)]/80 transition-all duration-300 group"
+          className="w-full mb-3 p-5 bg-[var(--color-accent-bg)] rounded-2xl text-left hover:bg-[var(--color-accent-bg)]/80 transition-all duration-300 group"
         >
           <div className="flex items-center justify-between">
             <div>
-              <div className="font-medium text-[var(--color-accent)]">开始复习</div>
+              <div className="font-medium text-[var(--color-accent)]">艾宾浩斯复习</div>
               <div className="text-sm text-[var(--color-accent-light)] mt-1">{dueWords.length} 个单词待复习</div>
             </div>
             <div className="w-9 h-9 rounded-full bg-[var(--color-accent)]/10 flex items-center justify-center text-[var(--color-accent)] group-hover:bg-[var(--color-accent)]/20 transition-all">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </div>
+          </div>
+        </button>
+      )}
+
+      {state.wrongBook.length > 0 && (
+        <button
+          onClick={() => {
+            const words = state.wrongBook.map(r => ({
+              id: r.wordId,
+              english: r.english,
+              chinese: r.chinese,
+              pronunciation: r.pronunciation,
+              partOfSpeech: r.partOfSpeech,
+            }))
+            dispatch({ type: 'START_QUIZ', payload: { bankId: 'review-all', words, isReview: true } })
+            navigate('/quiz/review')
+          }}
+          className="w-full mb-6 p-5 bg-white rounded-2xl text-left border border-[var(--color-border-light)] hover:border-[var(--color-accent)]/30 hover:shadow-sm transition-all duration-300 group"
+        >
+          <div className="flex items-center justify-between">
+            <div>
+              <div className="font-medium text-[var(--color-text)]">复习全部错词</div>
+              <div className="text-sm text-[var(--color-text-muted)] mt-1">{state.wrongBook.length} 个错词</div>
+            </div>
+            <div className="w-9 h-9 rounded-full bg-[var(--color-bg-input)] flex items-center justify-center text-[var(--color-text-muted)] group-hover:bg-[var(--color-text)] group-hover:text-white transition-all">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
             </div>
           </div>
